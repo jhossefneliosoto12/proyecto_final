@@ -37,7 +37,7 @@ def mostrar_productos():
         print("No hay productos registrados.")
         return
 
-    print("\n=== INVENTARIO ===")
+    print("=== INVENTARIO ===")
     for codigo, datos in inventario.items():
         print(f"Código: {codigo}")
         print(f"Nombre: {datos['nombre']}")
@@ -101,7 +101,7 @@ def registrar_venta():
     print(f"Venta registrada. Total: Bs. {total}")
 
 def reporte_ventas():
-    print("\n=== REPORTE DE VENTAS ===")
+    print("=== REPORTE DE VENTAS ===")
 
     total_general = 0
 
@@ -116,7 +116,7 @@ def reporte_ventas():
     print(f"TOTAL GENERAL VENDIDO: Bs. {total_general}")
 
 def productos_agotados():
-    print("\n=== PRODUCTOS AGOTADOS ===")
+    print("=== PRODUCTOS AGOTADOS ===")
 
     encontrado = False
 
@@ -132,7 +132,7 @@ def productos_agotados():
 
 while True:
 
-    print("\n===== MENÚ =====")
+    print("===== MENÚ =====")
     print("1. Agregar producto")
     print("2. Mostrar inventario")
     print("3. Buscar producto")
